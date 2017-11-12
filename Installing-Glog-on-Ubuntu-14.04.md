@@ -1,4 +1,4 @@
-1. Download new version gflags and compile.
+1. Download gflags and compile it:
 
 ```bash
   $ mkdir build && cd build
@@ -6,7 +6,7 @@
   $ make && sudo make install
 ```
 
-2. If you encounter `undefined reference to 'google::FlagRegisterer::FlagRegisterer'`, you need to remove the old gflags installation as follows:
+2. If you encounter the error `undefined reference to 'google::FlagRegisterer::FlagRegisterer'`, you need to remove the old gflags installation as follows:
 
 ```bash
   $ sudo apt-get purge libgflags-dev
@@ -19,8 +19,7 @@
   $ cmake --build <build-dir>
 ```
 
-
-4. Download glog and compile.
+4. Download glog and compile it:
 
 ```bash
   $ ./configure
