@@ -1,5 +1,3 @@
-# Installing Glog on Ubuntu 14.04
-
 1. Download new version gflags and compile.
 
 ```bash
