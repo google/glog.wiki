@@ -6,13 +6,13 @@
   $ make && sudo make install
 ```
 
-2. If you encounter `undefined reference to 'google::FlagRegisterer::FlagRegisterer'`, remove the old gflags installation as follows:
+2. If you encounter `undefined reference to 'google::FlagRegisterer::FlagRegisterer'`, you need to remove the old gflags installation as follows:
 
 ```bash
   $ sudo apt-get purge libgflags-dev
 ```
 
-3. If you encounter the error `something wrong with flag 'flagfile' in file 'XXX.cc'`, you are possibly trying to link file 'XXX.cc' both statically and dynamically into the executable. To resolve the problem, you must build a shared version of all libraries. Using CMake this can be done by setting the `BUILD_SHARED_LIBS` CMake option to `ON`, and then recompiling both gflags and glog.
+3. If you encounter the error `something wrong with flag 'flagfile' in file 'XXX.cc'`, you are possibly trying to link file `XXX.cc` both statically and dynamically into the executable. To resolve the problem, you must build a shared version of all libraries. Using CMake this can be done by setting the `BUILD_SHARED_LIBS` CMake option to `ON`, and then recompiling both gflags and glog.
 
 ```bash
   $ cmake -DBUILD_SHARED_LIBS:BOOL=ON <project-dir>
@@ -20,7 +20,7 @@
 ```
 
 
-4. Download new version glog and compile.
+4. Download glog and compile.
 
 ```bash
   $ ./configure
